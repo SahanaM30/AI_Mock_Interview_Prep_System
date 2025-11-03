@@ -205,7 +205,7 @@ function AddNewInterview() {
                       <label>Job Description/Tech Stack (In Short)</label>
                       <Textarea
                         onChange={(event) => setJobDesc(event.target.value)}
-                        placeholder="Ex. React, Angular, NodeJs, NextJs etc."
+                        placeholder="Ex. React, Angular, NodeJs, NextJs, HTML, CSS etc."
                         required
                       />
                     </div>
